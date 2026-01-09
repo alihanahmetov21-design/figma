@@ -1,0 +1,515 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #fff;;
+    background-color:#141414;
+}
+
+header {
+    padding: 40px 50px 10px 50px;
+    background-color:#141414;
+ }
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+ }
+
+.logo img {
+    width: 160px;
+    height: 33px;
+    margin-left:50px;
+ }
+
+.menu {
+    display: flex;
+    gap: 40px;
+    list-style-type: none;
+
+
+ }
+.menu a {
+    color:white;
+    text-decoration:none ;
+    font-weight:400;
+    font-size: 17px;
+ }
+.menu a:hover {
+    color:#118DA8 ;
+
+}
+.hero {
+    display:flex ;
+    justify-content: space-between;
+    padding: 50px;
+}
+.image {
+    width: 650px;
+    height: 873.43px;
+}
+.content {
+    max-width: 500px;
+
+}
+.content h2 {
+    font-size:70px ;
+    font-weight: 400;
+    color: #fff;
+    line-height: 80px;
+    margin-top: 300px;
+    margin-bottom:  50px; ;
+}
+
+.content h2 span {
+    font-size: 75px;
+    font-weight: 400;
+
+}
+.content p {
+    font-size: 15px;
+    font-weight: 400;
+  
+
+}
+
+.platforms {
+    margin-top: 15px;
+    
+}
+
+.icons {
+    width: 33px;
+    height: 32px;
+    margin-right: 15px;
+    
+}
+
+.header2 {
+    display: flex;
+    justify-content: space-between;
+    color: #FFFFFF; 
+    align-items: center;
+    height:99px;
+}
+
+
+.btn-secondary {
+    width:178px;
+    height:51px;
+    background-color: #118DA8;
+    color: #fff;
+    border: none;
+    border-radius:6px;  
+    margin-right:50px;
+}
+
+.card {
+    background-color: #000000;
+    height: 545px;
+    width: 1300px;
+    border-radius:32px;
+    margin-top:39.56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.info {
+    width: 778px;
+    height:465px;
+    margin-left:53px;
+}
+
+
+.gear {
+    width:41px;
+    height: 27px;
+    margin-top:7.56px;
+    border-left: 16px;
+    font-weight: 400;
+    font-size: 18px;
+    color: #FFFFFF;
+}
+
+.episode {
+    width:66px;
+    height:27px;
+    margin-top: 48px;
+    font-weight: 400;
+    font-size: 17px;
+    color: #118DA8;
+}
+
+
+.title {
+    width: 701px;
+    height: 141px;
+    margin-top: 17.56px;
+    font-weight: 400;
+    font-size: 64px;
+    color: #FFFFFF;
+    margin-bottom: 28px;
+}
+
+
+.subtitle {
+    width: 757px;
+    height: 99px;
+    margin-top:28px;
+    font-weight: 400;
+    font-size: 28px;
+    padding: 56px;
+    margin-top:28px;
+}
+
+
+.btn {
+    width:178px;
+    height:51px;
+    background-color: #118DA8;
+    color: #fff;
+    border: none;
+    border-radius:6px;  
+    margin-top:30px;
+}
+
+
+
+.content31 {
+    display: flex;
+    padding: 146px 148px 60px ;
+}
+    
+.sterelka {
+    margin-bottom: 20px;
+}
+
+.meet {
+   color: #118DA8;
+   font-weight: 400;
+   font-size: 18px;
+   line-height: 27px;
+   margin-top: 20px;
+}
+
+
+.title31{
+    color: #fff;
+    width: 496px;
+    height: 80px;
+    font-weight: 400;
+    font-size: 65px;
+    line-height: 79.2px;
+    margin-bottom: 28px;
+    
+}
+
+
+.subttile {
+    color:  #FFFFFFB2;
+    width: 556px;
+    height:66px;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+   margin-bottom: 33px;
+}
+
+
+.name {
+    color:  #FFFFFFB2;
+    width: 528px;
+    height:66px;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    margin-top: 33px;
+}
+
+.card3-1 {
+    width: 642px;
+    height: 332px;
+     margin-bottom: 57.13;
+     margin-top: 60px;
+    
+
+}
+
+
+.content3-1 {
+    width: 1300px;
+    height: 387px;
+    display: flex;
+    gap: 76px;
+
+}
+
+.email {
+    color: #118DA8;
+    font-weight: 400;
+    font-size:18px;
+    line-height: 27px;
+}
+
+.title3-1 {
+  color: #fff;
+    font-weight: 400;
+    font-size:72px;
+    line-height: 79.2px; 
+   
+   
+}
+
+.searg-box  {
+   border: none;
+    outline: none;
+    font-size: 12px;
+    font-weight:400;
+    line-height: 16px;
+    margin-left: 20px;
+    background-color:transparent;
+    border: none;
+    color: #D6D8DE;
+    font-size: 16px;
+   
+}
+
+
+
+.input1 {
+    width: 522px;
+    height: 82px;
+    background-color: #191919;
+    color: #FFFFFFB2;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28.8px;
+    border: 1px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+
+}
+
+
+
+
+.input2 {
+     width: 522px;
+    height: 82px;
+     background-color: #191919;
+    color: #FFFFFFB2;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28.8px;
+    border-radius: 6px;
+
+}
+
+.btn3-1 {
+    width: 87px;
+    height: 48px;
+    background-color:#118DA8;
+    color:#FFFFFFB2;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 28.8px;
+    margin-top: 20px;
+}
+
+
+.input1  input { border: none;
+    outline: none;
+    font-size: 12px;
+    font-weight:400;
+    line-height: 16px;
+    margin-left: 20px;
+    background-color:transparent;
+    border: none;
+    color: #D6D8DE;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+
+.input2  input {
+     border: none;
+    outline: none;
+    font-size: 12px;
+    font-weight:400;
+    line-height: 16px;
+    margin-left: 20px;
+    background-color:transparent;
+    border: none;
+    color: #D6D8DE;
+    font-size: 16px;
+}
+
+
+.card33 {
+    background-color: #000000;
+    width: 421px;
+    height: 321px;
+    border-radius: 33px;
+    gap: 16px;
+    padding: 50px;
+
+}
+
+.card3-3 {
+    background-color: #FCFF51;
+    gap: 5px;
+    margin-bottom: 16px;
+}
+
+  .cardo {
+    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+    width: 1440px;
+    height: 911px;
+  }
+
+
+
+.giv {
+    color: #FFFFFF;
+    margin-top: 21.64px;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 42.2px;
+    margin-bottom: 19px;
+
+
+}
+
+
+
+.giv2 {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28.8px;
+    margin-top: 19px;
+
+}
+
+
+
+.casd {
+    color: #FFFFFF;
+    width:222.81700134277344 ;
+    height: 45.470306396484375;
+    margin-right: 223.14;
+}
+
+
+
+
+.internet {
+    margin-top: 19px;
+    gap: 10px;
+    
+}
+
+.text {
+    gap: 16px;
+}
+
+
+.home {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    margin-bottom: 10px;
+}
+
+.about {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    margin-bottom: 10px;
+}
+
+.episode4 {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    margin-bottom: 10px;
+}
+
+.contact {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+}
+
+
+
+.guedi {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 27px;
+    margin-bottom: 10px;
+
+}
+
+.instructions {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 27px;
+    margin-bottom: 10px;
+}
+
+.changelog {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 27px;
+    margin-bottom: 10px;
+}
+
+.gredit {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 27px;
+    margin-bottom: 10px;
+}
+
+.pedfolws {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 27px;
+    margin-bottom: 10px;
+}
+
+.lecenses {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 27px;
+}
+
+
+.spotify {
+    gap: 16px;
+
+}
+
+
+.card4-4 {
+    display: flex;
+    padding: 50px;
+    justify-content:space-between;
+}
